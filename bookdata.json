@@ -1,0 +1,17 @@
+[
+  {
+    "department": "Science",
+    "title": "Introduction to Physics",
+    "content": "This book covers the fundamentals of physics including motion, forces, and energy..."
+  },
+  {
+    "department": "Science",
+    "title": "Biology Basics",
+    "content": "An overview of biological systems, cells, and life processes..."
+  },
+  {
+    "department": "History",
+    "title": "World War II",
+    "content": "A comprehensive look at the causes, events, and aftermath of the Second World War..."
+  }
+]
